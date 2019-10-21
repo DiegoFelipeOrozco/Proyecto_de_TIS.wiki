@@ -1,4 +1,3 @@
-# Conceptos y términos del modelo del dominio 
 ## Rutina
 Es algo que hacemos con frecuencia en la semana y sabemos cuánto tiempo nos toma ejecutarlo, bien porque nosotros establecimos un tiempo para hacerlo o bien porque factores externos establecen que debe ejecutarse en ese tiempo, por ejemplo: hay un horario establecido para cada una de tus asignaturas, puesto que el profe no siempre está ahí dando la cátedra; todos los días reservas un tiempo para comer, bañarte, ver alguna serie tv, practicar algún hobbie...normalmente todas estas cosas te toman el mismo tiempo siempre y las haces sin falta a lo largo de la semana.
 Una rutina es algo similar a lo que en Google Calendar se conoce como Evento, pero con una frecuencia semanal programada, es decir, que ocurre determinados días de la semana todas las semanas.
