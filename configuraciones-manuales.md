@@ -1,5 +1,7 @@
 # dependencias
 si recien has clonado el proyecto o te has bajado los cambios de una nueva rama y al correrlo no te reconoce alguna dependencia, usa `npm install` en la consola de comandos de node parado en el directorio raíz del proyecto react.
+# ejecución en dispositivos físicos
+En este [enlace](https://facebook.github.io/react-native/docs/running-on-device) hay una explicación detallada de como ejecutar sobre dispositivos físicos...puede que tengas problemas con el Metro server; si es asi, intenta en la consola de comandos `adb -s <device name> reverse tcp:8081 tcp:8081` cambiando `<devise name>` por el nombre que te devuleva `adb devises`
 # credenciales de APIs
 por seguridad, los archivos que contienen claves de autenticación se ignoran al momento de subir los cambios al origen remoto...por lo que es necesario que cada desarrollador los tenga.
 ## firebase
