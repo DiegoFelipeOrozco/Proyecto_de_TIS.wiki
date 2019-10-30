@@ -5,4 +5,19 @@ En este [enlace](https://facebook.github.io/react-native/docs/running-on-device)
 # credenciales de APIs
 por seguridad, los archivos que contienen claves de autenticación se ignoran al momento de subir los cambios al origen remoto...por lo que es necesario que cada desarrollador los tenga.
 ## firebase
+el archivo de las credenciales debe tener la dirección `./src/database/init.js` y su estructura es así:
+
+`const firebaseConfig = {
+  apiKey: "<clave api web>",
+  authDomain: "<ID del proyecto>.firebaseapp.com",
+  databaseURL: "https://<ID del proyecto>.firebaseio.com",
+  projectId: "<ID del proyecto>",
+  storageBucket: "<ID del proyecto>.appspot.com",
+  messagingSenderId: "<cloud messaging/ID del remitente>",
+  appId: "<ID de la app>",
+};
+export default firebaseConfig;`
+
+ingresa a la consola de firebase, entra al proyecto y en la configuración de la app móvil registrada "tareas a tiempo" podrás encontrar todos los ids y claves del proyecto y de la app.
+
 ingresa a la consola de firebase, entra al proyecto y en la configuración de la app móvil registrada "tareas a tiempo" podrás descargar el _google-servises.json_; colócalo en el directorio _app_ de _android_ del proyecto react...su dirección deberia quedar asi: `/android/app/google-services.json`.
