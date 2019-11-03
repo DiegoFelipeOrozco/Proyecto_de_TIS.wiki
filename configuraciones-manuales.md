@@ -21,8 +21,3 @@ export default firebaseConfig;`
 ingresa a la consola de firebase, entra al proyecto y en la configuración de la app móvil registrada "tareas a tiempo" podrás encontrar todos los ids y claves del proyecto y de la app.
 
 ingresa a la consola de firebase, entra al proyecto y en la configuración de la app móvil registrada "tareas a tiempo" podrás descargar el _google-servises.json_; colócalo en el directorio _app_ de _android_ del proyecto react...su dirección deberia quedar asi: `/android/app/google-services.json`.
-# Documentación de librerías externas
-## firebase realtime database
-https://invertase.io/oss/react-native-firebase/v6/database
-## react native testing library
-https://www.native-testing-library.com/docs/intro
